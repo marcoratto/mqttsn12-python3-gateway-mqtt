@@ -1,0 +1,2 @@
+# MQTT-SN Gateway
+An MQTT-SN bridge, or more commonly an MQTT-SN gateway, bridges the gap between resource-constrained MQTT-SN devices (like wireless sensors) and standard MQTT brokers by translating MQTT for Sensor Networks (MQTT-SN) messages to MQTT messages. It allows small, low-power devices to connect and communicate with a central MQTT broker over a suitable transport (such as UDP or a message-based transport) by handling topic ID registration and managing connections on behalf of the devices. 
